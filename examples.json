@@ -1,0 +1,42 @@
+{
+	"about": "VitalFerry plan links, version 1. Every link under 'opens' keeps opening in later versions of the app, with this schedule: links are added here, never changed or removed. Those under 'refused' open no plan. In a plan, the kinds and weekdays stand in the app's order, null for length is no end, and null for wait is the app's own choice.",
+	"opens": [
+		{"what": "Blood pressure every morning and evening for a week", "link": "https://vitalferry.app/plan#v=1&name=Morning+and+evening&length=7&kind=blood_pressure&on=every&times=07:00-10:00,19:00-22:00&readings=1",
+			"plan": {"name": "Morning and evening", "length": 7, "kinds": [{"kind": "blood_pressure", "on": "every", "times": ["07:00-10:00", "19:00-22:00"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "Two readings each time, 2 minutes apart", "link": "https://vitalferry.app/plan#v=1&name=My+week&length=7&kind=blood_pressure&on=every&times=07:00-10:00,19:00-22:00&readings=2&wait=2",
+			"plan": {"name": "My week", "length": 7, "kinds": [{"kind": "blood_pressure", "on": "every", "times": ["07:00-10:00", "19:00-22:00"], "readings": 2, "wait": 2}], "leftOut": []}},
+		{"what": "Temperature three times a day for 3 days", "link": "https://vitalferry.app/plan#v=1&name=Temperature&length=3&kind=temperature&on=every&times=08:00-09:00,14:00-15:00,20:00-21:00&readings=1",
+			"plan": {"name": "Temperature", "length": 3, "kinds": [{"kind": "temperature", "on": "every", "times": ["08:00-09:00", "14:00-15:00", "20:00-21:00"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "Two kinds: blood pressure on chosen weekdays, oxygen every second evening, no end", "link": "https://vitalferry.app/plan#v=1&name=My+week&kind=blood_pressure&on=mon,wed,fri&times=06:30-09:00&readings=3&wait=5&kind=oxygen&on=every2&times=21:00-22:00&readings=1",
+			"plan": {"name": "My week", "length": null, "kinds": [{"kind": "blood_pressure", "on": "mon,wed,fri", "times": ["06:30-09:00"], "readings": 3, "wait": 5}, {"kind": "oxygen", "on": "every2", "times": ["21:00-22:00"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "Only the needed fields", "link": "https://vitalferry.app/plan#v=1&kind=oxygen&times=20:00-21:30",
+			"plan": {"name": null, "length": null, "kinds": [{"kind": "oxygen", "on": "every", "times": ["20:00-21:30"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "Every third day for a year, four times a day, 10 minutes apart", "link": "https://vitalferry.app/plan#v=1&length=365&kind=temperature&on=every3&times=00:00-01:00,07:00-08:00,12:00-13:00,22:00-23:59&readings=3&wait=10",
+			"plan": {"name": null, "length": 365, "kinds": [{"kind": "temperature", "on": "every3", "times": ["00:00-01:00", "07:00-08:00", "12:00-13:00", "22:00-23:59"], "readings": 3, "wait": 10}], "leftOut": []}},
+		{"what": "A name with other letters, several readings without a wait", "link": "https://vitalferry.app/plan#v=1&name=%C3%89%C3%A9n%20week&length=1&kind=blood_pressure&on=sat,sun&times=08:30-09:30&readings=2",
+			"plan": {"name": "Één week", "length": 1, "kinds": [{"kind": "blood_pressure", "on": "sat,sun", "times": ["08:30-09:30"], "readings": 2, "wait": null}], "leftOut": []}},
+		{"what": "A field the format doesn't have is left out, and the app names it", "link": "https://vitalferry.app/plan#v=1&kind=blood_pressure&times=07:00-10:00&if_above=140",
+			"plan": {"name": null, "length": null, "kinds": [{"kind": "blood_pressure", "on": "every", "times": ["07:00-10:00"], "readings": 1, "wait": null}], "leftOut": ["if_above"]}},
+		{"what": "A name with signs, encoded", "link": "https://vitalferry.app/plan#v=1&name=Mom%27s+week+%28A%26B%29+100%25&kind=blood_pressure&times=07:00-10:00",
+			"plan": {"name": "Mom's week (A&B) 100%", "length": null, "kinds": [{"kind": "blood_pressure", "on": "every", "times": ["07:00-10:00"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "Kinds and weekdays in another order: the app shows them in its own", "link": "https://vitalferry.app/plan#v=1&kind=oxygen&times=20:00-21:00&kind=blood_pressure&on=fri,mon&times=07:00-10:00",
+			"plan": {"name": null, "length": null, "kinds": [{"kind": "blood_pressure", "on": "mon,fri", "times": ["07:00-10:00"], "readings": 1, "wait": null}, {"kind": "oxygen", "on": "every", "times": ["20:00-21:00"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "Colons and commas encoded, as some apps do", "link": "https://vitalferry.app/plan#v=1&kind=temperature&times=07%3A00-08%3A00%2C20%3A00-21%3A00",
+			"plan": {"name": null, "length": null, "kinds": [{"kind": "temperature", "on": "every", "times": ["07:00-08:00", "20:00-21:00"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "The website's first address", "link": "https://vitalferry.ogin.dev/plan#v=1&length=7&kind=blood_pressure&times=07:00-10:00",
+			"plan": {"name": null, "length": 7, "kinds": [{"kind": "blood_pressure", "on": "every", "times": ["07:00-10:00"], "readings": 1, "wait": null}], "leftOut": []}},
+		{"what": "The app's own address, which the website's button opens", "link": "vitalferry://plan#v=1&length=7&kind=blood_pressure&times=07:00-10:00",
+			"plan": {"name": null, "length": 7, "kinds": [{"kind": "blood_pressure", "on": "every", "times": ["07:00-10:00"], "readings": 1, "wait": null}], "leftOut": []}}
+	],
+	"refused": [
+		{"why": "no kind of reading", "link": "https://vitalferry.app/plan#v=1&name=My+week&length=7"},
+		{"why": "no times", "link": "https://vitalferry.app/plan#v=1&kind=oxygen"},
+		{"why": "times come before their kind", "link": "https://vitalferry.app/plan#v=1&times=07:00-10:00&kind=blood_pressure"},
+		{"why": "one time instead of a window", "link": "https://vitalferry.app/plan#v=1&kind=blood_pressure&times=08:00"},
+		{"why": "a window past midnight", "link": "https://vitalferry.app/plan#v=1&kind=temperature&times=22:00-06:00"},
+		{"why": "windows that overlap", "link": "https://vitalferry.app/plan#v=1&kind=blood_pressure&times=07:00-09:00,08:00-10:00"},
+		{"why": "the same kind twice", "link": "https://vitalferry.app/plan#v=1&kind=oxygen&times=07:00-08:00&kind=oxygen&times=20:00-21:00"},
+		{"why": "a length of no days", "link": "https://vitalferry.app/plan#v=1&length=0&kind=oxygen&times=07:00-08:00"},
+		{"why": "not a weekday", "link": "https://vitalferry.app/plan#v=1&kind=oxygen&on=monday&times=07:00-08:00"}
+	]
+}
